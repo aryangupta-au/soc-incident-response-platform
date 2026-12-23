@@ -1,0 +1,37 @@
+{
+  "_notice": "Fictional synthetic sample payloads for POST /api/v1/incidents. IPs are RFC 5737 documentation addresses; domains are example.*.",
+  "incidents": [
+    {
+      "title": "[Synthetic] Phishing email impersonating payroll",
+      "description": "Fictional demo record: staff reported an email asking them to update bank details via an external link.",
+      "severity": "medium",
+      "category": "phishing",
+      "source": "user_report",
+      "reporter": "demo-user",
+      "assignee": "demo-analyst",
+      "affected_assets": [
+        "mailbox:demo-user@example.com"
+      ],
+      "tags": [
+        "synthetic",
+        "payroll"
+      ]
+    },
+    {
+      "title": "[Synthetic] Repeated failed VPN sign-ins",
+      "description": "Fictional demo record: 400 failed sign-ins against the VPN gateway in 30 minutes, no successes.",
+      "severity": "high",
+      "category": "brute_force",
+      "source": "siem",
+      "reporter": "siem-rule-auth-01",
+      "assignee": "demo-analyst",
+      "affected_assets": [
+        "vpn-gateway-01"
+      ],
+      "tags": [
+        "synthetic",
+        "vpn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Architecture diagram">
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <text x="48" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#0f172a">Architecture — layered, standard-library only</text>
+  <text x="48" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#475569">FastAPI-style separation (routers → services → repositories → models) without external dependencies.</text>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#0e7490"/></marker></defs>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g>
+      <rect x="48" y="140" width="320" height="110" rx="14" fill="#e0f2fe" stroke="#0284c7"/>
+      <text x="72" y="178" font-size="21" font-weight="700" fill="#0c4a6e">REST API (WSGI)</text>
+      <text x="72" y="206" font-size="16" fill="#334155">soc_ir/api.py · /api/v1 routes</text>
+      <text x="72" y="230" font-size="16" fill="#334155">JSON in/out · error mapping</text>
+    </g>
+    <g>
+      <rect x="48" y="300" width="320" height="110" rx="14" fill="#ccfbf1" stroke="#0d9488"/>
+      <text x="72" y="338" font-size="21" font-weight="700" fill="#134e4a">CLI</text>
+      <text x="72" y="366" font-size="16" fill="#334155">soc_ir/cli.py · python -m soc_ir</text>
+      <text x="72" y="390" font-size="16" fill="#334155">seed · triage · reports · serve</text>
+    </g>
+    <path d="M368 195 H452" stroke="#0e7490" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M368 355 H452 V275" fill="none" stroke="#0e7490" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="460" y="140" width="340" height="270" rx="14" fill="#0b1f3a"/>
+      <text x="488" y="182" font-size="22" font-weight="700" fill="#f8fafc">Service layer</text>
+      <text x="488" y="216" font-size="16" fill="#bae6fd">soc_ir/services.py</text>
+      <text x="488" y="252" font-size="16" fill="#e2e8f0">• Incident lifecycle &amp; timeline</text>
+      <text x="488" y="282" font-size="16" fill="#e2e8f0">• IOC validation &amp; correlation</text>
+      <text x="488" y="312" font-size="16" fill="#e2e8f0">• Playbook checklist engine</text>
+      <text x="488" y="342" font-size="16" fill="#e2e8f0">• SLA, escalation &amp; statistics</text>
+      <text x="488" y="380" font-size="15" fill="#94a3b8">playbooks.py · sla.py · ioc.py · models.py</text>
+    </g>
+    <path d="M800 275 H884" stroke="#0e7490" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="892" y="140" width="260" height="270" rx="14" fill="#fef9c3" stroke="#ca8a04"/>
+      <text x="916" y="182" font-size="21" font-weight="700" fill="#713f12">SQLite</text>
+      <text x="916" y="216" font-size="16" fill="#334155">soc_ir/db.py (repository)</text>
+      <text x="916" y="252" font-size="16" fill="#334155">incidents</text>
+      <text x="916" y="282" font-size="16" fill="#334155">iocs · timeline</text>
+      <text x="916" y="312" font-size="16" fill="#334155">playbook_runs</text>
+      <text x="916" y="342" font-size="16" fill="#334155">counters (INC ids)</text>
+      <text x="916" y="380" font-size="15" fill="#64748b">parameterised SQL · WAL</text>
+    </g>
+    <g>
+      <rect x="460" y="462" width="340" height="110" rx="14" fill="#ede9fe" stroke="#7c3aed"/>
+      <text x="488" y="500" font-size="20" font-weight="700" fill="#4c1d95">Reports</text>
+      <text x="488" y="530" font-size="16" fill="#334155">soc_ir/reports.py — JSON + printable</text>
+      <text x="488" y="554" font-size="16" fill="#334155">HTML with defanged IOCs</text>
+    </g>
+    <path d="M630 410 V454" stroke="#0e7490" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="48" y="462" width="320" height="110" rx="14" fill="#ffe4e6" stroke="#e11d48"/>
+      <text x="72" y="500" font-size="20" font-weight="700" fill="#881337">Config</text>
+      <text x="72" y="530" font-size="16" fill="#334155">JSON file + SOC_IR_* env vars</text>
+      <text x="72" y="554" font-size="16" fill="#334155">SLA targets · bind · database path</text>
+    </g>
+  </g>
+</svg>

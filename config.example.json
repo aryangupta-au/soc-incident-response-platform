@@ -1,0 +1,24 @@
+{
+  "db_path": "soc_ir.db",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "organisation": "Example SOC (fictional)",
+  "sla_minutes": {
+    "critical": [
+      15,
+      240
+    ],
+    "high": [
+      60,
+      480
+    ],
+    "medium": [
+      240,
+      1440
+    ],
+    "low": [
+      1440,
+      4320
+    ]
+  }
+}

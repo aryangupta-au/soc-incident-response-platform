@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="SOC Incident Response Platform banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#0e3a4d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#7dd3fc" fill="none">
+    <path d="M760 60 L900 120 L1040 60 L1120 160 L980 260 L820 240 L720 150 Z"/>
+    <circle cx="760" cy="60" r="6" fill="#7dd3fc"/><circle cx="900" cy="120" r="6" fill="#7dd3fc"/>
+    <circle cx="1040" cy="60" r="6" fill="#7dd3fc"/><circle cx="1120" cy="160" r="6" fill="#7dd3fc"/>
+    <circle cx="980" cy="260" r="6" fill="#7dd3fc"/><circle cx="820" cy="240" r="6" fill="#7dd3fc"/>
+  </g>
+  <g transform="translate(72,78)">
+    <path d="M60 0 L116 20 V66 C116 112 92 142 60 160 C28 142 4 112 4 66 V20 Z" fill="none" stroke="url(#accent)" stroke-width="7"/>
+    <path d="M34 82 L54 102 L90 58" fill="none" stroke="#2dd4bf" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="238" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#f8fafc">SOC Incident Response Platform</text>
+  <text x="240" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#bae6fd">Incident lifecycle · IOC store · Playbook checklists · SLA &amp; escalation</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#e0f2fe">
+    <rect x="240" y="212" width="150" height="40" rx="20" fill="#123a5c"/><text x="270" y="238">Python 3</text>
+    <rect x="406" y="212" width="150" height="40" rx="20" fill="#123a5c"/><text x="446" y="238">SQLite</text>
+    <rect x="572" y="212" width="150" height="40" rx="20" fill="#123a5c"/><text x="612" y="238">REST API</text>
+    <rect x="738" y="212" width="150" height="40" rx="20" fill="#123a5c"/><text x="788" y="238">CLI</text>
+  </g>
+  <text x="240" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#94a3b8">Defensive security operations tooling · synthetic demo data only</text>
+</svg>

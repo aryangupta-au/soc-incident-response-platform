@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soc-incident-response-platform"
+version = "1.0.0"
+description = "Defensive SOC incident management: lifecycle, IOC store, playbook checklists, SLA/escalation, REST API and CLI (Python standard library only)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aryan Gupta" }]
+keywords = ["soc", "incident-response", "cybersecurity", "siem", "playbook"]
+
+[project.scripts]
+soc-ir = "soc_ir.cli:main"
+
+[tool.setuptools]
+packages = ["soc_ir"]

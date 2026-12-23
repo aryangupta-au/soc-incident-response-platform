@@ -1,0 +1,13 @@
+services:
+  soc-ir:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"   # localhost only: the API has no auth (see README)
+    environment:
+      SOC_IR_ORG: "Example SOC (fictional)"
+    volumes:
+      - soc-data:/data
+    restart: unless-stopped
+
+volumes:
+  soc-data:
